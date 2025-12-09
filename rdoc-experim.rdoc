@@ -1,3 +1,20 @@
+
+# experiments .. rdoc file format creative misuse ?
+
+aaaa
+b
+  com
+  d
+d
+d
+	e
+	e
+f8
+f8
+
+
+
+
 [wiki-f8](wiki-f8)
 [[]]
 [wiki-f8](/wiki-f8)
@@ -15,12 +32,3 @@ https://github.com/martin12333/marti-onedrive/tree/main2/git-f8[qqqq]
 
 L<pod|https://github.com/martin12333/marti-onedrive/tree/main2/git-f8>
 "texti":https://github.com/martin12333/marti-onedrive/tree/main2/git-f8
-
-
-
-
-
-
-
-
-
