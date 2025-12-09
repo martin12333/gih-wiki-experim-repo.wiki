@@ -1,12 +1,19 @@
-# :markup: TomDoc
 
 # experiments .. rdoc file format creative misuse ?
+
+no # :markup: TomDoc
 
 aaaa
 b
 [c]
   c
 c::
+  cc
+  com
+  d
+  e:: ee 
+    q
+    w
   com
   d
   [e]
@@ -18,11 +25,13 @@ d
 	e
 	e
 
-f8::
-f8
+[e2]
+  f8::
+    f8
 
+  g::
 
-
+h::
 
 [wiki-f8](wiki-f8)
 [[]]
